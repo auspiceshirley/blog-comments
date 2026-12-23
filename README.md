@@ -1,6 +1,6 @@
 ## @auspiceshirley/blog-comments
 
-Welcome to my personal blog!~🍎
+Welcome to my personal blog!
 
 You can visit it at [Shirley Auspice's Blog](https://blog.auspiceshirley.dev).
 
@@ -8,8 +8,6 @@ You can visit it at [Shirley Auspice's Blog](https://blog.auspiceshirley.dev).
 
 This repository hosts the comments for my blog, powered by [Giscus](https://github.com/giscus/giscus).  
 All comments are stored as GitHub Discussions.
-
-The blog is built with [Astro](https://github.com/withastro/astro) and the [Fuwari](https://github.com/saicaca/fuwari) theme, deployed via [Cloudflare Pages](https://pages.cloudflare.com/).
 
 ## House Rules for Comments
 
